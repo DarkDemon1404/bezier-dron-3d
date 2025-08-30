@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Prototipo 3D - Curvas de Bézier (Dron)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="ui">
+    <h1>Simulación 3D: Trayectorias suaves para drones (Curvas de Bézier)</h1>
+    <div class="controls">
+      <label>t (Cúbica): <input id="tCubic" type="range" min="0" max="1" step="0.001" value="0"></label>
+      <label>t (Cuadrática): <input id="tQuad" type="range" min="0" max="1" step="0.001" value="0"></label>
+      <label><input id="showCubic" type="checkbox" checked> Mostrar cúbica</label>
+      <label><input id="showQuad" type="checkbox" checked> Mostrar cuadrática</label>
+      <label><input id="showGrid" type="checkbox" checked> Mostrar grid</label>
+    </div>
+    <p>Arrastra los puntos de control (clic + arrastrar). Usa el ratón para orbitar / hacer zoom (arrastrar con botón derecho o rueda).</p>
+  </div>
+  <div id="container"></div>
+
+  <!-- three.js and helpers from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/examples/js/controls/DragControls.js"></script>
+  <script src="sketch3d.js"></script>
+</body>
+</html>
